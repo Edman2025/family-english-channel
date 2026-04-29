@@ -1,0 +1,32 @@
+# Audio output
+output/*.mp3
+output/*.wav
+output/*.srt
+output/*.json
+output/*.txt
+segments/*.mp3
+
+# Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

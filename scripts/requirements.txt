@@ -1,0 +1,7 @@
+# Family English Channel — Python dependencies
+# No external packages required — uses stdlib + ffmpeg
+#
+# Required system tools (install via Homebrew on macOS):
+#   brew install ffmpeg
+#
+# Python version: 3.9+
