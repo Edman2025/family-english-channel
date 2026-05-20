@@ -1,0 +1,78 @@
+{
+  "name": "family-english-studio",
+  "version": "1.0.0",
+  "description": "亲子英语工坊 - AI 英语内容创作工具",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "web": "node src/web-server.js",
+    "build": "electron-builder --mac",
+    "build-dir": "electron-builder --mac --dir",
+    "postinstall": "chmod +x scripts/resolve_python.sh"
+  },
+  "author": "Edman Zhang",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.3.0",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.familyenglishstudio.app",
+    "productName": "Family English Studio",
+    "icon": "scripts/FamilyEnglishChannel.icns",
+    "directories": {
+      "output": "dist",
+      "buildResources": "scripts"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "icon": "scripts/FamilyEnglishChannel.icns"
+    },
+    "dmg": {
+      "contents": [
+        {
+          "x": 130,
+          "y": 220
+        },
+        {
+          "x": 410,
+          "y": 220,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    },
+    "files": [
+      "src/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "scripts/generate_audio.py",
+        "to": "scripts/generate_audio.py"
+      },
+      {
+        "from": "scripts/transcribe_media.py",
+        "to": "scripts/transcribe_media.py"
+      },
+      {
+        "from": "scripts/voxcpm_clone.py",
+        "to": "scripts/voxcpm_clone.py"
+      },
+      {
+        "from": "scripts/resolve_python.sh",
+        "to": "scripts/resolve_python.sh"
+      }
+    ],
+    "asar": true
+  }
+}

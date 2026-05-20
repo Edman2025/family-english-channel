@@ -1,32 +1,36 @@
-# Audio output
-output/*.mp3
-output/*.wav
-output/*.srt
-output/*.json
-output/*.txt
-segments/*.mp3
-
-# Environment
-.env
-.env.local
-*.env
-
-# Python
-__pycache__/
-*.py[cod]
-*.so
-.Python
-
-# macOS
 .DS_Store
-.AppleDouble
-.LSOverride
+.env
+.env.*
+!.env.web.example
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+node_modules/
+dist/
+input/
+output/
+segments/
+__pycache__/
+*.pyc
+*.pyo
 
-# Logs
-*.log
+family_english_audio/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.m4v
+*.dmg
+*.blockmap
+
+scripts/FamilyEnglishChannel.iconset/
+
+family-english-promo/.thumbnails/
+family-english-promo/.waveform-cache/
+family-english-promo/renders/
+family-english-promo/snapshots/
+family-english-promo/capture/screenshots/

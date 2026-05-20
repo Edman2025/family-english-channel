@@ -1,7 +1,7 @@
-# Family English Channel — Python dependencies
-# No external packages required — uses stdlib + ffmpeg
-#
-# Required system tools (install via Homebrew on macOS):
-#   brew install ffmpeg
-#
-# Python version: 3.9+
+# Optional Python dependencies for local transcription and VoxCPM voice cloning.
+# The core audio generator uses Python stdlib plus ffmpeg/ffprobe.
+faster-whisper
+voxcpm
+torch
+torchaudio
+soundfile

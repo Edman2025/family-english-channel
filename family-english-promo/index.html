@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Family English Studio Promo</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #fafafa;
+        color: #2d3436;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+          "Microsoft YaHei", sans-serif;
+      }
+
+      #main {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #fafafa;
+      }
+
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: none;
+        opacity: 0;
+        overflow: hidden;
+        background: #fafafa;
+      }
+
+      .scene-1 {
+        display: block;
+      }
+
+      .scene-content {
+        width: 100%;
+        height: 100%;
+        padding: 86px 104px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 34px;
+      }
+
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .logo {
+        width: 92px;
+        height: 92px;
+        border-radius: 20px;
+        box-shadow: 0 20px 48px rgba(255, 107, 107, 0.22);
+      }
+
+      .eyebrow {
+        color: #636e72;
+        font-size: 28px;
+        font-weight: 600;
+      }
+
+      .title {
+        max-width: 930px;
+        margin: 0;
+        color: #2d3436;
+        font-size: 86px;
+        line-height: 1.02;
+        font-weight: 800;
+      }
+
+      .s1-title {
+        max-width: 780px;
+        font-size: 66px;
+      }
+
+      .copy {
+        max-width: 760px;
+        color: #636e72;
+        font-size: 34px;
+        line-height: 1.28;
+        font-weight: 500;
+      }
+
+      .app-frame {
+        position: absolute;
+        right: 92px;
+        top: 144px;
+        width: 920px;
+        height: 518px;
+        padding: 14px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 18px;
+        box-shadow: 0 38px 90px rgba(45, 52, 54, 0.18);
+      }
+
+      .app-frame img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .chip-row {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .chip {
+        padding: 14px 22px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 999px;
+        color: #2d3436;
+        font-size: 24px;
+        font-weight: 700;
+        box-shadow: 0 12px 34px rgba(45, 52, 54, 0.08);
+      }
+
+      .accent-bar {
+        width: 84px;
+        height: 8px;
+        border-radius: 999px;
+        background: #ff6b6b;
+      }
+
+      .panel-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 34px;
+        align-items: stretch;
+      }
+
+      .panel {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 18px;
+        box-shadow: 0 24px 60px rgba(45, 52, 54, 0.1);
+        padding: 34px;
+      }
+
+      .panel-title {
+        margin: 0 0 22px;
+        font-size: 34px;
+        line-height: 1.15;
+        font-weight: 800;
+        color: #2d3436;
+      }
+
+      .script-line {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 58px;
+        margin-bottom: 14px;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        font-size: 25px;
+        line-height: 1.2;
+      }
+
+      .role {
+        min-width: 116px;
+        color: #c43c42;
+        font-weight: 800;
+      }
+
+      .voice-stack {
+        display: grid;
+        gap: 18px;
+      }
+
+      .voice-card {
+        display: grid;
+        grid-template-columns: 74px 1fr 150px;
+        gap: 18px;
+        align-items: center;
+        padding: 18px;
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+      }
+
+      .avatar {
+        width: 74px;
+        height: 74px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 18px;
+        background: #ffe66d;
+        color: #2d3436;
+        font-size: 38px;
+      }
+
+      .voice-name {
+        font-size: 28px;
+        font-weight: 800;
+        color: #2d3436;
+      }
+
+      .voice-meta {
+        margin-top: 5px;
+        color: #3f4649;
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .meter {
+        width: 150px;
+        height: 12px;
+        border-radius: 999px;
+        background: #e5e7eb;
+        overflow: hidden;
+      }
+
+      .meter-fill {
+        width: 72%;
+        height: 100%;
+        border-radius: inherit;
+        background: #4ecdc4;
+      }
+
+      .output-stage {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .episode-card {
+        grid-column: 1 / 4;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px 34px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 18px;
+        box-shadow: 0 28px 70px rgba(45, 52, 54, 0.12);
+      }
+
+      .episode-title {
+        font-size: 48px;
+        font-weight: 850;
+      }
+
+      .success-pill {
+        padding: 13px 22px;
+        border-radius: 999px;
+        background: rgba(0, 184, 148, 0.12);
+        color: #007a62;
+        font-size: 26px;
+        font-weight: 800;
+      }
+
+      .badge {
+        min-height: 148px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        box-shadow: 0 20px 54px rgba(45, 52, 54, 0.09);
+      }
+
+      .badge-icon {
+        font-size: 34px;
+      }
+
+      .badge-title {
+        font-size: 28px;
+        font-weight: 800;
+      }
+
+      .badge-copy {
+        color: #3f4649;
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .progress {
+        grid-column: 1 / 4;
+        height: 18px;
+        border-radius: 999px;
+        background: #e5e7eb;
+        overflow: hidden;
+      }
+
+      .progress-fill {
+        width: 0%;
+        height: 100%;
+        border-radius: inherit;
+        background: #ff6b6b;
+      }
+
+      .practice-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .big-phrase {
+        color: #2d3436;
+        font-size: 98px;
+        line-height: 1.02;
+        font-weight: 850;
+      }
+
+      .phrase-card {
+        margin: 20px 0;
+        padding: 24px 28px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        color: #2d3436;
+        font-size: 32px;
+        font-weight: 800;
+        box-shadow: 0 20px 50px rgba(45, 52, 54, 0.1);
+      }
+
+      .phrase-card span {
+        color: #3f4649;
+        font-size: 24px;
+        font-weight: 650;
+      }
+
+      .cta-scene .scene-content {
+        align-items: center;
+        text-align: center;
+      }
+
+      .cta-card {
+        width: 1010px;
+        padding: 56px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 18px;
+        box-shadow: 0 36px 90px rgba(45, 52, 54, 0.14);
+      }
+
+      .cta-title {
+        margin: 0;
+        color: #2d3436;
+        font-size: 70px;
+        line-height: 1.05;
+        font-weight: 850;
+      }
+
+      .cta-subtitle {
+        color: #3f4649;
+        font-size: 30px;
+        font-weight: 650;
+      }
+
+      .cta-button {
+        margin-top: 8px;
+        padding: 18px 32px;
+        background: #a62e34;
+        color: #ffffff;
+        border-radius: 999px;
+        font-size: 28px;
+        font-weight: 850;
+      }
+
+      .spark {
+        position: absolute;
+        width: 18px;
+        height: 18px;
+        border-radius: 5px;
+        background: #ffe66d;
+        opacity: 0.75;
+      }
+
+      .spark.teal {
+        background: #4ecdc4;
+      }
+
+      .spark.coral {
+        background: #ff6b6b;
+      }
+
+      .wipe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 50;
+        opacity: 0;
+        background: #ff6b6b;
+      }
+
+      .wipe.teal {
+        background: #4ecdc4;
+      }
+
+      .wipe.yellow {
+        background: #ffe66d;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="main"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="20"
+      data-width="1920"
+      data-height="1080"
+    >
+      <section class="scene scene-1">
+        <div class="scene-content">
+          <div class="brand-row s1-brand">
+            <img class="logo" src="assets/family-english-logo-scene1.svg" alt="" />
+            <div>
+              <div class="eyebrow">Family English Studio</div>
+              <div class="accent-bar"></div>
+            </div>
+          </div>
+          <h1 class="title s1-title">家庭日常，英语节目。</h1>
+          <p class="copy s1-copy">从剧本、音色到音乐、封面、字幕，一站式完成亲子英语内容。</p>
+          <div class="chip-row">
+            <div class="chip s1-chip">早餐对话</div>
+            <div class="chip s1-chip">睡前故事</div>
+            <div class="chip s1-chip">上学路上</div>
+          </div>
+        </div>
+        <div class="app-frame s1-frame"><img src="assets/app-home-scene1.png" alt="" /></div>
+        <div class="spark s1-spark" style="left: 118px; top: 786px"></div>
+        <div class="spark teal s1-spark" style="left: 1680px; top: 104px"></div>
+        <div class="spark coral s1-spark" style="left: 1508px; top: 824px"></div>
+      </section>
+
+      <section class="scene scene-2">
+        <div class="scene-content">
+          <div class="brand-row s2-brand">
+            <img class="logo" src="assets/family-english-logo-scene2.svg" alt="" />
+            <div class="eyebrow">从剧本到声音</div>
+          </div>
+          <div class="panel-grid">
+            <div class="panel s2-script">
+              <h2 class="panel-title">写一段简单的家庭场景</h2>
+              <div class="script-line"><div class="role">Mom</div><div>Hello everyone，欢迎来到我们的英语节目。</div></div>
+              <div class="script-line"><div class="role">Dyson</div><div>今天我们坐在沙发上练习英语。</div></div>
+              <div class="script-line"><div class="role">Dane</div><div>I talk! Hello friends!</div></div>
+              <div class="script-line"><div class="role">Mom</div><div>很好，我们一起说一遍。</div></div>
+            </div>
+            <div class="panel s2-voices">
+              <h2 class="panel-title">给每个家人选择音色</h2>
+              <div class="voice-stack">
+                <div class="voice-card">
+                  <div class="avatar">M</div>
+                  <div><div class="voice-name">妈妈 Mom</div><div class="voice-meta">温柔女声 · 0.93x</div></div>
+                  <div class="meter"><div class="meter-fill"></div></div>
+                </div>
+                <div class="voice-card">
+                  <div class="avatar" style="background: #4ecdc4">D</div>
+                  <div><div class="voice-name">Dyson</div><div class="voice-meta">聪明男孩 · 0.96x</div></div>
+                  <div class="meter"><div class="meter-fill" style="width: 82%; background: #ff6b6b"></div></div>
+                </div>
+                <div class="voice-card">
+                  <div class="avatar" style="background: #ff6b6b; color: #2d3436">D</div>
+                  <div><div class="voice-name">Dane</div><div class="voice-meta">可爱童声 · 0.86x</div></div>
+                  <div class="meter"><div class="meter-fill" style="width: 58%; background: #ffe66d"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-3">
+        <div class="scene-content">
+          <div>
+            <div class="eyebrow s3-kicker">一次生成，素材齐全</div>
+            <h2 class="title s3-title">音频、字幕、音乐和封面都在一起。</h2>
+          </div>
+          <div class="output-stage">
+            <div class="episode-card s3-episode">
+              <div>
+                <div class="episode-title">第 001 集</div>
+                <div class="copy" style="font-size: 26px; margin-top: 8px">由家庭情景剧本生成</div>
+              </div>
+              <div class="success-pill">已完成</div>
+            </div>
+            <div class="badge s3-badge"><div class="badge-icon">MP3</div><div class="badge-title">清晰音频</div><div class="badge-copy">角色混音</div></div>
+            <div class="badge s3-badge"><div class="badge-icon">SRT</div><div class="badge-title">字幕文件</div><div class="badge-copy">可直接练习</div></div>
+            <div class="badge s3-badge"><div class="badge-icon">TXT</div><div class="badge-title">对话文本</div><div class="badge-copy">复盘台词</div></div>
+            <div class="badge s3-badge"><div class="badge-icon">Music</div><div class="badge-title">主题音乐</div><div class="badge-copy">伴奏或儿歌</div></div>
+            <div class="badge s3-badge"><div class="badge-icon">Cover</div><div class="badge-title">封面视觉</div><div class="badge-copy">缩略图素材</div></div>
+            <div class="badge s3-badge"><div class="badge-icon">WAV</div><div class="badge-title">母版文件</div><div class="badge-copy">高质量保存</div></div>
+            <div class="progress"><div class="progress-fill"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-4">
+        <div class="scene-content">
+          <div class="practice-wrap">
+            <div>
+              <div class="eyebrow s4-eyebrow">每天都能练</div>
+              <div class="big-phrase s4-title">练习也能像做节目。</div>
+            </div>
+            <div>
+              <div class="phrase-card s4-card">"How are you today?" <span>亲子问答</span></div>
+              <div class="phrase-card s4-card">"Let's say it together." <span>一起跟读</span></div>
+              <div class="phrase-card s4-card">"See you next time!" <span>节目收尾</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="spark teal s4-spark" style="left: 1530px; top: 140px"></div>
+        <div class="spark coral s4-spark" style="left: 190px; top: 860px"></div>
+        <div class="spark s4-spark" style="left: 1090px; top: 870px"></div>
+      </section>
+
+      <section class="scene scene-5 cta-scene">
+        <div class="scene-content">
+          <div class="cta-card s5-card">
+            <img class="logo s5-logo" src="assets/family-english-logo-scene5.svg" alt="" />
+            <h2 class="cta-title">一起做出下一集。</h2>
+            <div class="cta-subtitle">亲子英语工坊，让练习变成可以持续创作的家庭小节目。</div>
+            <div class="cta-button">打开工坊</div>
+          </div>
+          <div class="app-frame s5-frame" style="right: 110px; top: 732px; width: 390px; height: 220px">
+            <img src="assets/app-home-scene5.png" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <div class="wipe wipe-1"></div>
+      <div class="wipe teal wipe-2"></div>
+      <div class="wipe yellow wipe-3"></div>
+      <div class="wipe wipe-4"></div>
+      <audio
+        id="background-music"
+        src="assets/background-music.mp3"
+        data-start="0"
+        data-duration="20"
+        data-track-index="0"
+        data-volume="0.18"
+      ></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      tl.set(".scene-1", { display: "block", opacity: 1 }, 0);
+      tl.fromTo(".s1-brand", { y: 38, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 0.2);
+      tl.fromTo(".s1-title", { y: 54, opacity: 0 }, { y: 0, opacity: 1, duration: 0.78, ease: "expo.out" }, 0.45);
+      tl.fromTo(".s1-copy", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" }, 0.8);
+      tl.fromTo(".s1-chip", { y: 26, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.52, stagger: 0.09, ease: "back.out(1.5)" }, 1.08);
+      tl.fromTo(".s1-frame", { x: 110, y: 30, opacity: 0, scale: 0.93 }, { x: 0, y: 0, opacity: 1, scale: 1, duration: 0.9, ease: "power4.out" }, 0.58);
+      tl.fromTo(".s1-spark", { opacity: 0, scale: 0.3, rotation: -20 }, { opacity: 0.75, scale: 1, rotation: 12, duration: 0.5, stagger: 0.12, ease: "back.out(2)" }, 1.25);
+      tl.to(".s1-frame", { y: -10, duration: 2.2, ease: "sine.inOut" }, 1.65);
+
+      tl.fromTo(".wipe-1", { x: -1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.32, ease: "power3.in" }, 3.75);
+      tl.set(".scene-2", { display: "block", opacity: 1 }, 4.02);
+      tl.to(".wipe-1", { x: 1920, duration: 0.42, ease: "power3.out" }, 4.08);
+      tl.set(".scene-1", { display: "none" }, 4.48);
+
+      tl.fromTo(".s2-brand", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.58, ease: "power2.out" }, 4.18);
+      tl.fromTo(".s2-script", { x: -70, opacity: 0, scale: 0.97 }, { x: 0, opacity: 1, scale: 1, duration: 0.68, ease: "expo.out" }, 4.42);
+      tl.fromTo(".script-line", { x: -36, opacity: 0 }, { x: 0, opacity: 1, duration: 0.44, stagger: 0.13, ease: "power3.out" }, 4.78);
+      tl.fromTo(".s2-voices", { x: 70, opacity: 0, scale: 0.97 }, { x: 0, opacity: 1, scale: 1, duration: 0.68, ease: "expo.out" }, 4.64);
+      tl.fromTo(".voice-card", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.12, ease: "back.out(1.4)" }, 5.12);
+      tl.fromTo(".meter-fill", { scaleX: 0 }, { scaleX: 1, duration: 1.05, ease: "power2.inOut", transformOrigin: "left center" }, 5.55);
+
+      tl.fromTo(".wipe-2", { y: 1080, opacity: 1 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.in" }, 8.7);
+      tl.set(".scene-3", { display: "block", opacity: 1 }, 9.02);
+      tl.to(".wipe-2", { y: -1080, duration: 0.48, ease: "power3.out" }, 9.08);
+      tl.set(".scene-2", { display: "none" }, 9.56);
+
+      tl.fromTo(".s3-kicker", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 9.25);
+      tl.fromTo(".s3-title", { y: 42, opacity: 0 }, { y: 0, opacity: 1, duration: 0.72, ease: "expo.out" }, 9.42);
+      tl.fromTo(".s3-episode", { y: 50, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.7, ease: "back.out(1.35)" }, 10.0);
+      tl.fromTo(".s3-badge", { y: 54, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, stagger: 0.08, ease: "power3.out" }, 10.52);
+      tl.to(".progress-fill", { width: "100%", duration: 2.7, ease: "power1.inOut" }, 10.85);
+      tl.to(".s3-episode", { y: -8, duration: 1.9, ease: "sine.inOut" }, 11.65);
+
+      tl.fromTo(".wipe-3", { scale: 0.02, opacity: 1 }, { scale: 1.5, opacity: 1, duration: 0.45, ease: "power2.in" }, 14.55);
+      tl.set(".scene-4", { display: "block", opacity: 1 }, 14.95);
+      tl.to(".wipe-3", { opacity: 0, duration: 0.34, ease: "power2.out" }, 15.02);
+      tl.set(".scene-3", { display: "none" }, 15.36);
+
+      tl.fromTo(".s4-eyebrow", { y: 32, opacity: 0 }, { y: 0, opacity: 1, duration: 0.48, ease: "power2.out" }, 15.15);
+      tl.fromTo(".s4-title", { x: -65, opacity: 0 }, { x: 0, opacity: 1, duration: 0.76, ease: "expo.out" }, 15.28);
+      tl.fromTo(".s4-card", { x: 70, opacity: 0, scale: 0.96 }, { x: 0, opacity: 1, scale: 1, duration: 0.52, stagger: 0.12, ease: "back.out(1.4)" }, 15.55);
+      tl.fromTo(".s4-spark", { opacity: 0, scale: 0.2, rotation: 0 }, { opacity: 0.75, scale: 1.15, rotation: 35, duration: 0.52, stagger: 0.1, ease: "back.out(2)" }, 15.9);
+
+      tl.fromTo(".wipe-4", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.28, ease: "power3.in" }, 17.75);
+      tl.set(".scene-5", { display: "block", opacity: 1 }, 18.04);
+      tl.to(".wipe-4", { x: -1920, duration: 0.36, ease: "power3.out" }, 18.06);
+      tl.set(".scene-4", { display: "none" }, 18.42);
+
+      tl.fromTo(".s5-card", { y: 55, scale: 0.95 }, { y: 0, scale: 1, duration: 0.72, ease: "back.out(1.3)" }, 18.24);
+      tl.fromTo(".s5-logo", { y: 20, opacity: 0, scale: 0.82 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 18.4);
+      tl.fromTo(".s5-frame", { y: 34, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.56, ease: "power2.out" }, 18.71);
+      tl.to(".cta-card", { opacity: 0, duration: 0.32, ease: "power2.in" }, 19.66);
+      tl.to(".s5-frame", { opacity: 0, duration: 0.28, ease: "power2.in" }, 19.7);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

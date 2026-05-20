@@ -1,0 +1,12 @@
+[
+  {
+    "url": "http://127.0.0.1:4173/logo.svg",
+    "type": "Image",
+    "contexts": [
+      "img[src]"
+    ],
+    "notes": "亲子英语工坊",
+    "description": "亲子英语工坊",
+    "aboveFold": true
+  }
+]

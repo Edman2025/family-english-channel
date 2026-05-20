@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Family English Studio logo">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="12" x2="110" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A66"/>
+      <stop offset="0.52" stop-color="#FF5F6D"/>
+      <stop offset="1" stop-color="#4ECDC4"/>
+    </linearGradient>
+    <linearGradient id="page" x1="32" y1="42" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF4D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M31 47c12-7 24-5 33 4v49c-10-8-22-10-33-4V47Z" fill="url(#page)" opacity="0.96"/>
+  <path d="M97 47c-12-7-24-5-33 4v49c10-8 22-10 33-4V47Z" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M64 51v49" stroke="#2D3436" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round"/>
+  <rect x="53" y="29" width="22" height="42" rx="11" fill="#2D3436"/>
+  <rect x="58" y="34" width="12" height="27" rx="6" fill="#FFFFFF" opacity="0.22"/>
+  <path d="M45 57c0 12 8 21 19 21s19-9 19-21" fill="none" stroke="#2D3436" stroke-width="7" stroke-linecap="round"/>
+  <path d="M64 78v18" stroke="#2D3436" stroke-width="7" stroke-linecap="round"/>
+  <path d="M52 96h24" stroke="#2D3436" stroke-width="7" stroke-linecap="round"/>
+  <path d="M32 35c-4 3-7 7-9 12M96 35c4 3 7 7 9 12" stroke="#FFE66D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M39 28c-2 2-4 4-5 7M89 28c2 2 4 4 5 7" stroke="#FFE66D" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M101 74l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FFE66D"/>
+  <path d="M26 77l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>

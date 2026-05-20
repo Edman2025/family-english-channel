@@ -1,0 +1,277 @@
+[div] Family English Studio
+[button] 📁 打开输出文件夹
+[h1] 欢迎来到亲子英语工坊
+[p] 准备好和家人一起创造英语魔法了吗？
+[div] 剧本数
+[div] 已生成剧集
+[div] 总音频时长
+[h2] 最近剧集
+[div] 加载中...
+[span] 🎙️
+[span] 新建剧集
+[span] 从剧本生成音频
+[span] 设计音乐
+[span] 生成背景音乐与儿歌
+[span] 🖼️
+[span] 设计封面
+[span] 生成封面与缩略图
+[h1] 🎙️ 剧集生成器
+[p] 编写或粘贴剧本，配置音色，一键生成音频
+[label] 剧集编号
+[h2] 📝 剧本内容
+[button] ✨ AI 生成剧本
+[button] 📋 加载示例
+[button] 🗑️ 清空
+[option] A1-A2
+[option] A2-B1
+[h2] 🔊 音色配置
+[span] 妈妈 Mom
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[span] 0.93x
+[span] 300ms
+[span] Dyson
+[span] (10岁)
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[span] 0.96x
+[span] 280ms
+[span] Dane
+[span] (3岁)
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[span] 0.86x
+[span] 350ms
+[h2] 📦 输出格式
+[span] MP3
+[span] WAV
+[span] SRT 字幕
+[span] 文本 transcript
+[button] 🚀 开始生成音频
+[span] 正在生成第 001 集...
+[span] 001
+[h3] 集生成成功！
+[button] 🎵 MP3
+[button] 📀 WAV
+[button] 📝 SRT
+[button] 📄 文本
+[h4] 📝 对话文本
+[button] 🎙️ 继续生成
+[button] 📁 打开文件夹
+[h1] 📚 所有剧集
+[button] + 新建剧集
+[option] 最新优先
+[option] 最旧优先
+[div] 加载剧集中...
+[h1] 🎵 音乐与儿歌
+[p] 生成背景音乐、频道片头曲和儿童英文歌
+[h2] 🎼 儿歌歌词
+[button] 生成歌词
+[h2] 🎧 生成音乐
+[span] 生成纯背景音乐，不使用歌词
+[button] 生成音乐
+[button] 打开音乐文件
+[h2] 📁 本地音乐文件
+[div] 加载中...
+[h1] 🖼️ 封面与视觉素材
+[p] 生成剧集封面、角色海报和频道缩略图
+[option] 剧集封面
+[option] 角色海报
+[option] 频道缩略图
+[option] 16:9
+[option] 1:1
+[option] 3:4
+[option] 4:3
+[option] 9:16
+[button] 生成图片
+[div] 0/1500
+[button] 打开图片文件
+[h2] 📁 本地图片文件
+[div] 加载中...
+[h1] ⚙️ 设置
+[h2] 🔑 API 配置
+[label] MiniMax API 密钥
+[label] 语音 API Base URL
+[label] Group ID（可选）
+[label] 语音模型
+[option] speech-2.8-hd（高清）
+[option] speech-2.6
+[label] 文本 API Base URL
+[label] 文本模型
+[option] MiniMax-M2.7
+[option] MiniMax-M2.7-highspeed
+[option] MiniMax-M2.5
+[option] MiniMax-M2.5-highspeed
+[option] MiniMax-M2.1
+[option] MiniMax-M2.1-highspeed
+[option] MiniMax-M2
+[label] 音乐 API Base URL
+[label] 音乐模型
+[label] 图片 API Base URL
+[label] 图片模型
+[button] 测试语音模型
+[div] 会发送一段极短文本到语音接口。
+[button] 测试文本模型
+[div] 会发送一句极短 prompt 到文本接口。
+[button] 测试歌词模型
+[div] 会发送一句极短歌词 prompt。
+[button] 测试音乐模型
+[div] 会生成一段测试音乐，可能产生 API 消耗。
+[button] 测试图片模型
+[div] 会生成一张测试图片，可能产生 API 消耗。
+[h2] 🧩 MiniMax 能力清单
+[div] MiniMax-M2.7 / M2.x
+[div] 文本对话与推理。已用于 AI 生成情景剧本，可在“文本模型”里切换。
+[div] 已接入
+[div] lyrics_generation
+[div] 根据主题生成或续写歌词，可给片头曲、儿歌、频道主题歌使用。
+[div] 已接入
+[div] music-2.6
+[div] 根据风格描述和歌词生成完整歌曲，也支持纯伴奏。
+[div] 已接入
+[div] music-cover
+[div] 基于参考音频生成翻唱或改编，需要上传参考音频。
+[div] 暂不建议默认接入
+[div] image-01
+[div] 文生图/参考图生图，可生成剧集封面、角色海报、频道缩略图。
+[div] 已接入
+[div] coding-plan-search
+[div] Coding Plan 的网页搜索工具，适合代码代理查资料，不适合普通剧本生成。
+[div] 仅开发工具有用
+[div] coding-plan-vlm
+[div] Coding Plan 的图片理解工具，可分析图片内容，通常通过 MCP 使用。
+[div] 可用于素材理解
+[h2] 🔊 默认音色设置
+[label] 妈妈 Mom 音色
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[label] Dyson 音色
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[label] Dane 音色
+[option] English_CalmWoman · calm female
+[option] English_Graceful_Lady · graceful female
+[option] English_Whispering_girl · soft female
+[option] English_Compelling_Lady1 · expressive female
+[option] English_RadiantGirl · bright girl
+[option] English_PlayfulGirl · playful girl
+[option] English_SereneWoman · serene female
+[option] English_MaturePartner · mature female
+[option] English_UpsetGirl · emotional girl
+[option] English_Serious_Man · serious male
+[option] English_Trustworth_Man · trustworthy male
+[option] English_ReservedYoungMan · young male
+[option] English_Deep-VoicedGentleman · deep male
+[option] English_ManWithDeepVoice · deep voice
+[option] English_Magnetic_voiced_man · magnetic male
+[option] English_Aussie_Bloke · Aussie male
+[option] English_WiseScholar · wise scholar
+[option] English_expressive_narrator · narrator
+[option] clever_boy · boy
+[option] cute_boy · toddler boy
+[option] lovely_girl · girl
+[option] Sweet_Girl · sweet girl
+[h2] 🧰 运行环境
+[div] 正在检测...
+[h2] 📁 输出目录
+[button] 💾 保存设置

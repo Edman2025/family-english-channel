@@ -1,0 +1,16 @@
+[Unit]
+Description=Family English Studio Web
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/family-english-studio
+EnvironmentFile=/opt/family-english-studio/.env
+ExecStart=/usr/bin/npm run web
+Restart=always
+RestartSec=5
+User=familyenglish
+Group=familyenglish
+
+[Install]
+WantedBy=multi-user.target
